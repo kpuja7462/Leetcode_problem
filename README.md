@@ -18,6 +18,7 @@ here is the all problem solving by  my leetcode problem
 | [0035-search-insert-position](https://github.com/kpuja7462/Leetcode_problem/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/kpuja7462/Leetcode_problem/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/kpuja7462/Leetcode_problem/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/kpuja7462/Leetcode_problem/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/kpuja7462/Leetcode_problem/tree/master/0120-triangle) |
 | [0179-largest-number](https://github.com/kpuja7462/Leetcode_problem/tree/master/0179-largest-number) |
@@ -72,6 +73,7 @@ here is the all problem solving by  my leetcode problem
 | ------- |
 | [0015-3sum](https://github.com/kpuja7462/Leetcode_problem/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/kpuja7462/Leetcode_problem/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/kpuja7462/Leetcode_problem/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/kpuja7462/Leetcode_problem/tree/master/0179-largest-number) |
 ## Binary Search
@@ -107,6 +109,7 @@ here is the all problem solving by  my leetcode problem
 |  |
 | ------- |
 | [0046-permutations](https://github.com/kpuja7462/Leetcode_problem/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/kpuja7462/Leetcode_problem/tree/master/0047-permutations-ii) |
 | [0494-target-sum](https://github.com/kpuja7462/Leetcode_problem/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
