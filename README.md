@@ -13,6 +13,7 @@ here is the all problem solving by  my leetcode problem
 | [0018-4sum](https://github.com/kpuja7462/Leetcode_problem/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kpuja7462/Leetcode_problem/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/kpuja7462/Leetcode_problem/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kpuja7462/Leetcode_problem/tree/master/0035-search-insert-position) |
@@ -66,6 +67,7 @@ here is the all problem solving by  my leetcode problem
 | [0018-4sum](https://github.com/kpuja7462/Leetcode_problem/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kpuja7462/Leetcode_problem/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/kpuja7462/Leetcode_problem/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/kpuja7462/Leetcode_problem/tree/master/0189-rotate-array) |
 ## Sorting
